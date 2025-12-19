@@ -5,8 +5,14 @@ import 'package:projects/home_screen/massage_model.dart';
 import 'package:projects/home_screen/massages_widget.dart';
 import 'package:projects/home_screen/whats_app_home_screen_appBar.dart';
 
-class HomeScreen extends StatelessWidget {
-   HomeScreen({super.key});
+class HomeScreen extends StatefulWidget {
+   const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
 List<MassageModel>massages =[
   MassageModel(massage: 'Hallo'),
   MassageModel(massage: 'Hallo',isSender: true),
@@ -14,6 +20,7 @@ List<MassageModel>massages =[
   MassageModel(image: AppAssets.routeImage),
   MassageModel(massage: 'what a great content to learn flutter',isSender: true),
 ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
